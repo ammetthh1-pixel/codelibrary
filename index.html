@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLibrary | Votre Bibliothèque Numérique</title>
+    <!-- Correction du lien Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Effet Glassmorphism personnalisé */
+        .glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans">
+
+  <!-- Navbar Sticky avec Glassmorphism -->
+  <nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 md:px-20 py-4 glass">
+    <div class="text-2xl font-extrabold tracking-tighter text-blue-400 flex items-center">
+      <div class="w-10 h-10 bg-blue-600 rounded-lg mr-3 flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
+        CL
+      </div>
+      CodeLibrary
+    </div>
+
+    <!-- Menu desktop -->
+    <div class="hidden md:flex gap-10 text-sm font-medium uppercase tracking-widest">
+      <a href="#" class="hover:text-blue-400 transition-colors">Accueil</a>
+      <a href="#" class="hover:text-blue-400 transition-colors">Projets</a>
+      <a href="#" class="hover:text-blue-400 transition-colors">Bibliothèque</a>
+    </div>
+
+    <button class="hidden md:block bg-blue-600 hover:bg-blue-500 px-6 py-2 rounded-full font-bold transition-all transform hover:scale-105 shadow-lg shadow-blue-600/30">
+      S'inscrire
+    </button>
+
+    <div class="md:hidden text-2xl cursor-pointer">☰</div>
+  </nav>
+
+  <!-- Hero Section avec Animation -->
+  <section class="relative pt-32 pb-16 md:pt-48 md:pb-32 px-6 md:px-20 flex flex-col md:flex-row items-center gap-16 overflow-hidden">
+    <!-- Dégradé de fond décoratif -->
+    <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl -z-10"></div>
+    
+    <div class="max-w-2xl">
+      <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6 bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">
+        Apprenez à coder <span class="text-blue-500">simplement</span> et efficacement.
+      </h1>
+      <p class="text-lg text-slate-400 mb-8 leading-relaxed">
+        Découvrez des ressources exclusives en Python, Langage C et Développement Web conçues pour les étudiants de première année.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <button class="bg-blue-600 hover:bg-blue-500 px-8 py-4 rounded-xl font-bold transition-all shadow-xl shadow-blue-600/20">
+          Commencer l'aventure
+        </button>
+        <button class="border border-slate-700 hover:bg-slate-800 px-8 py-4 rounded-xl font-bold transition-all">
+          Voir le catalogue
+        </button>
+      </div>
+    </div>
+
+    <div class="relative group">
+      <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+      <img src="images/ChatGPT Image 16 avr. 2026, 07_50_32.png" alt="Illustration Code" class="relative w-full max-w-md rounded-2xl shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]" />
+    </div>
+  </section>
+
+  <!-- Section Cours avec Grille Optimisée -->
+  <section class="px-6 md:px-20 py-24 bg-slate-900/50">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Nos parcours d'excellence</h2>
+      <p class="text-slate-400 max-w-lg mx-auto">Choisissez votre spécialisation et progressez avec des exercices concrets et des projets réels.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Card Python -->
+      <div class="group bg-slate-800/50 border border-slate-700 p-8 rounded-2xl hover:border-blue-500/50 transition-all duration-300">
+        <div class="w-12 h-12 bg-yellow-500/10 text-yellow-500 rounded-lg flex items-center justify-center mb-6 text-2xl font-bold">🐍</div>
+        <h3 class="text-xl font-bold mb-3">Python Master Class</h3>
+        <p class="text-slate-400 mb-6 text-sm">Maîtrisez la syntaxe, les listes et initiez-vous au Machine Learning.</p>
+        <button class="w-full py-3 rounded-lg border border-slate-600 group-hover:bg-blue-600 group-hover:border-blue-600 transition-all font-semibold">Étudier le cours</button>
+      </div>
+
+      <!-- Card C -->
+      <div class="group bg-slate-800/50 border border-slate-700 p-8 rounded-2xl hover:border-blue-500/50 transition-all duration-300">
+        <div class="w-12 h-12 bg-blue-500/10 text-blue-500 rounded-lg flex items-center justify-center mb-6 text-2xl font-bold">C</div>
+        <h3 class="text-xl font-bold mb-3">Langage C (Expert)</h3>
+        <p class="text-slate-400 mb-6 text-sm">Comprenez la gestion mémoire, les pointeurs et les structures de données.</p>
+        <button class="w-full py-3 rounded-lg border border-slate-600 group-hover:bg-blue-600 group-hover:border-blue-600 transition-all font-semibold">Étudier le cours</button>
+      </div>
+
+      <!-- Card Web -->
+      <div class="group bg-slate-800/50 border border-slate-700 p-8 rounded-2xl hover:border-blue-500/50 transition-all duration-300">
+        <div class="w-12 h-12 bg-cyan-500/10 text-cyan-500 rounded-lg flex items-center justify-center mb-6 text-2xl font-bold">🌐</div>
+        <h3 class="text-xl font-bold mb-3">Développement Web</h3>
+        <p class="text-slate-400 mb-6 text-sm">Créez des interfaces modernes avec HTML5, CSS3 et JavaScript.</p>
+        <button class="w-full py-3 rounded-lg border border-slate-600 group-hover:bg-blue-600 group-hover:border-blue-600 transition-all font-semibold">Étudier le cours</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 px-6">
+    <div class="max-w-5xl mx-auto rounded-3xl p-12 text-center bg-gradient-to-br from-blue-600 to-indigo-900 shadow-2xl shadow-blue-500/20">
+      <h2 class="text-4xl font-bold mb-6">Prêt à propulser votre carrière ?</h2>
+      <p class="text-blue-100 text-lg mb-10 max-w-2xl mx-auto">Rejoignez la communauté CodeLibrary et commencer votre aventure dés aujourdh'hui.</p>
+      <button class="bg-white text-blue-700 px-10 py-4 rounded-xl font-black uppercase tracking-tighter hover:bg-blue-50 transition-all transform hover:-translate-y-1">
+        Créer mon compte gratuit
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 border-t border-slate-800 pt-16 pb-8 px-6 md:px-20">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+      <div class="col-span-1 md:col-span-1">
+        <div class="text-xl font-bold text-white mb-6">CodeLibrary</div>
+        <p class="text-slate-400 text-sm">La première bibliothèque numérique dédiée à la réussite des étudiants en informatique.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Plateforme</h4>
+        <ul class="text-slate-400 text-sm space-y-4">
+          <li><a href="#" class="hover:text-white transition">Cours théoriques</a></li>
+          <li><a href="#" class="hover:text-white transition">Défis pratiques</a></li>
+          <li><a href="#" class="hover:text-white transition">Projets guidés</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Communauté</h4>
+        <ul class="text-slate-400 text-sm space-y-4">
+          <li><a href="#" class="hover:text-white transition">Blog étudiant</a></li>
+          <li><a href="#" class="hover:text-white transition">Forum d'entraide</a></li>
+          <li><a href="#" class="hover:text-white transition">Discord</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6">Légal</h4>
+        <ul class="text-slate-400 text-sm space-y-4">
+          <li><a href="#" class="hover:text-white transition">Mentions légales</a></li>
+          <li><a href="#" class="hover:text-white transition">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-800 pt-8 text-center text-slate-500 text-xs">
+      © 2026 CodeLibrary. Fait avec passion pour les futurs développeurs.
+    </div>
+  </footer>
+
+</body>
+</html>
